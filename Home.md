@@ -1,0 +1,1 @@
+This is going to be an attempt at creating delta-checking versioned databases for MariaDB, licensed under GPL v2.
